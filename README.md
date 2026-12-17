@@ -47,7 +47,6 @@ RAG · LangGraph · LangChain · Agentic workflows · Tool calling · MCP · Emb
 
 ## Recognition
 
-- **Meta Llama GenAI Hackathon** — 4th place for an AI-powered wearable memory assistant.
 - **Prototype Fund Germany** — selected for a highly competitive federal grant supporting 25 software projects nationwide.
 - **Certified Scrum Developer** — Scrum Alliance, 2024.
 - **Registered Engineer** — PEC.
