@@ -34,7 +34,7 @@ I enjoy turning ambiguous customer problems into simple, dependable products—t
 TypeScript · JavaScript (ES6+)
 
 **Frontend**<br>
-React Ecosystem · Nextjs · Redux Toolkit · TanStack Query · Vite · Jest · Material UI · Radix UI · Microfrontends
+React js · Redux Toolkit · TanStack Query · Vite · Jest · Material UI · Radix UI · Microfrontends
 
 **Backend & data**<br>
 NestJS · Node.js · REST · GraphQL · PostgreSQL · TypeORM · Event-driven architecture · Docker
